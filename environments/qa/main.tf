@@ -2,7 +2,7 @@ module "ec2" {
   source = "../../modules/ec2"
 
   environment    = "qa"
-  instance_count = 2
+  instance_count = 3
   instance_type  = "t3.medium"
   ami_id         = "ami-0abcd1234"
 }
